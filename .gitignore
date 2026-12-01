@@ -1,0 +1,12 @@
+﻿venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.env
+vectorstore/
+chroma.sqlite3
+.vscode/
+.DS_Store
+documents/company_policy.pdf
+documents/MCA 2nd sem AA Notes Unit-4.pdf
